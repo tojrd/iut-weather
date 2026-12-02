@@ -29,10 +29,15 @@ return [
     ],
 
     'slack' => [
-        'notifications' => [
-            'bot_user_oauth_token' => env('SLACK_BOT_USER_OAUTH_TOKEN'),
-            'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
+            'notifications' => [
+                'bot_user_oauth_token' => env('SLACK_BOT_USER_OAUTH_TOKEN'),
+                'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
+            ],
         ],
+
+    'openweather' => [
+        'key' => env('OPENWEATHER_API_KEY'),
+        'base_url' => env('OPENWEATHER_BASE_URL', 'https://api.openweathermap.org'),
     ],
 
 ];
